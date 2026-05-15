@@ -1,7 +1,7 @@
 import { describe, test, expect } from "@jest/globals";
 import { fib, fibRecursive } from "./fib.js";
 
-describe.skip("fib", () => {
+describe("fib", () => {
   test("returns [0] for n = 1", () => {
     expect(fib(1)).toEqual([0]);
   });
